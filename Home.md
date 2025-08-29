@@ -21,11 +21,32 @@ There are 3 Java Editions:
       - jar : Java Archiver
       - java : java interpreter - .class class files into machine code - ready for JVM
 4. JRE for executing the java program
-5. JVM: It is a interpreter that it will convert the byte code to machine code and it will execute the program.![alt](url)
+5. JVM: It is a interpreter that it will convert the byte code to machine code and it will execute the program.
     a. Class Loader: Loading, linking, initializing
     b. Byte code verifier: Check the bytecode for any illigal code.
     c. Byte code interpreter: slower
     d. JIT Compiler: (faster and boosts the performance of the application during runtime)
 
-**static: If you want to use anything from the class without creating an object then static should be declared.
+
+## public static void main(String[] args)
+****static**: If you want to use anything from the class without creating an object then static should be declared.
+
+*There should be exactly one public class in a file and the name of the file should be the same as that of the class.
+
+**The main() is always defined as static (anything defined as static belongs to that class and can be accessed directly by the JVM).
+
+**since the main() does not return anything to the JVM, void is used as return type.
+
+## Varibles:
+### 1. Local Variable:
+         declared inside a method and can be used only inside that method. must be initialized before use.
+
+### 2. Instance variable (non-static):
+         - declared inside a class, outside of all the methods without using static keyword.
+         - each object has its own set of instance variables accessed using object reference.
+         - if it is not initialized by a programmer, then compiler will initialize it to default value.
+
+### Static variable:
+         - declared inside a class, outside of all the methods, using static keyword.
+         - accessed using name of the class. If it is not initialized by a programmer, then compiler will initialize to default.
 
