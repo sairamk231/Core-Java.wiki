@@ -17,3 +17,8 @@ A constructor is a special type of method that is used to initialize an object. 
 **Can a constructor be overloaded?**
 yes, It can be overloaded based on the number and type of parameters, similar to methods.
 
+Strings: In Java, string is a class that represents sequences of characters. String objects are immutable means once created, their values cannot be changed.
+
+
+
+
