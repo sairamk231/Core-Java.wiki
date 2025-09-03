@@ -19,6 +19,11 @@ yes, It can be overloaded based on the number and type of parameters, similar to
 
 Strings: In Java, string is a class that represents sequences of characters. String objects are immutable means once created, their values cannot be changed.
 
+ What is the difference between String, StringBuilder, and StringBuffer in Java?
 
+**Answer:**  
+- `String` is immutable, meaning once created, its value cannot be changed.
+- `StringBuilder` and `StringBuffer` are mutable, allowing modification of their contents.
+- `StringBuffer` is thread-safe (synchronized), whereas `StringBuilder` is not thread-safe and is faster in single-threaded scenarios.
 
 
