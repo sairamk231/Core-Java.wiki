@@ -14,18 +14,32 @@ There are 3 Java Editions:
 ## # **## Java Architecture:** 
 1. For Developing Java program we need JDK(Java Development Kit)
 2. For Executing the program we need JRE(Java Runtime Environment). JRE contains library of Java classes.
-3. JDK contains development tools and JRE
+3. JDK contains development tools + JRE
      Development Tools:
       - javac : Java Compiler - source code(.java) - byte code(.class)
       - jdb : Java Debugging tool
       - jar : Java Archiver
       - java : java interpreter - .class class files into machine code - ready for JVM
-4. JRE for executing the java program
+4. JRE for executing the java program. JRE contains JVM+Libraries
 5. JVM: It is a interpreter that it will convert the byte code to machine code and it will execute the program.
     a. Class Loader: Loading, linking, initializing
     b. Byte code verifier: Check the bytecode for any illigal code.
     c. Byte code interpreter: slower
     d. JIT Compiler: (faster and boosts the performance of the application during runtime)
+
+JDK: 
+
+**JVM**: It is like the engine that runs java byte code.
+
+Responsibilites:
+
+Loads byte code into memory.
+
+verifies code for security.
+
+Interprets/compiles byte code to machine code using JIT (Just-In-Time Compiler)
+
+Executes on the host OS (Windows, Linux, Mac, etc.)
 
 
 ## public static void main(String[] args)
